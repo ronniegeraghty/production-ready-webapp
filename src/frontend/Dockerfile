@@ -1,5 +1,5 @@
 # Production stage - no build needed for static frontend
-FROM node:20-alpine
+FROM node:25-alpine
 WORKDIR /app
 
 # Create non-root user for security
