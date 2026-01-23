@@ -15,7 +15,7 @@ jobs:
     name: Check for Base Image Updates
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       - name: Check Node.js base image updates
         id: check-node
@@ -41,7 +41,7 @@ jobs:
     needs: check-base-images
     if: github.event_name == 'workflow_dispatch'
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       - name: Trigger deployment workflow
         uses: actions/github-script@v7
