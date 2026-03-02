@@ -13,7 +13,7 @@
   "dependencies": {
     "@azure/cosmos": "^4.0.0",
     "@azure/identity": "^4.0.0",
-    "applicationinsights": "^2.9.0"
+    "applicationinsights": "^3.14.0"
   },
   "author": "",
   "license": "MIT"
